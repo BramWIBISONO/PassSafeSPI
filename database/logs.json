@@ -1,0 +1,10 @@
+[
+  {
+    "id": "log_001",
+    "userId": "usr_demo_101",
+    "action": "LOGIN_SUCCESS",
+    "timestamp": "2026-08-07T00:00:00.000Z",
+    "ipAddress": "127.0.0.1",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)"
+  }
+]

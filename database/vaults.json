@@ -1,0 +1,72 @@
+[
+  {
+    "id": "item_001",
+    "userId": "usr_demo_101",
+    "website": "GitHub",
+    "url": "https://github.com",
+    "username": "joni@gmail.com",
+    "email": "joni@gmail.com",
+    "encryptedPassword": "U2FsdGVkX19xN9vZ+W5A8YwHq0T2+1+Z9x4j6X5K3Y4=",
+    "notes": "Personal GitHub account for open source repositories and personal projects.",
+    "category": "Social",
+    "favorite": true,
+    "createdAt": "2026-08-01T10:15:00.000Z",
+    "updatedAt": "2026-08-05T14:20:00.000Z"
+  },
+  {
+    "id": "item_002",
+    "userId": "usr_demo_101",
+    "website": "Netflix",
+    "url": "https://netflix.com",
+    "username": "joni@gmail.com",
+    "email": "joni@gmail.com",
+    "encryptedPassword": "U2FsdGVkX1+9Kx8vZ+W5A8YwHq0T2+1+Z9x4j6X5K3Y4=",
+    "notes": "Premium HD subscription account.",
+    "category": "Entertainment",
+    "favorite": false,
+    "createdAt": "2026-08-02T11:00:00.000Z",
+    "updatedAt": "2026-08-02T11:00:00.000Z"
+  },
+  {
+    "id": "item_003",
+    "userId": "usr_demo_101",
+    "website": "Google",
+    "url": "https://google.com",
+    "username": "joni@gmail.com",
+    "email": "joni@gmail.com",
+    "encryptedPassword": "U2FsdGVkX1/7N0vZ+W5A8YwHq0T2+1+Z9x4j6X5K3Y4=",
+    "notes": "Primary Google Workspace and Gmail account.",
+    "category": "Personal",
+    "favorite": true,
+    "createdAt": "2026-08-02T12:30:00.000Z",
+    "updatedAt": "2026-08-04T09:10:00.000Z"
+  },
+  {
+    "id": "item_004",
+    "userId": "usr_demo_101",
+    "website": "Steam",
+    "url": "https://store.steampowered.com",
+    "username": "joni_123",
+    "email": "joni@gmail.com",
+    "encryptedPassword": "U2FsdGVkX18aM1vZ+W5A8YwHq0T2+1+Z9x4j6X5K3Y4=",
+    "notes": "Steam gaming profile.",
+    "category": "Entertainment",
+    "favorite": false,
+    "createdAt": "2026-08-03T15:45:00.000Z",
+    "updatedAt": "2026-08-03T15:45:00.000Z"
+  },
+  {
+    "id": "item_005",
+    "userId": "usr_demo_101",
+    "website": "Facebook",
+    "url": "https://facebook.com",
+    "username": "joni@gmail.com",
+    "email": "joni@gmail.com",
+    "encryptedPassword": "U2FsdGVkX1+P83vZ+W5A8YwHq0T2+1+Z9x4j6X5K3Y4=",
+    "notes": "Social networking profile.",
+    "category": "Social",
+    "favorite": false,
+    "createdAt": "2026-08-04T18:00:00.000Z",
+    "updatedAt": "2026-08-04T18:00:00.000Z"
+  }
+]

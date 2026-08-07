@@ -1,0 +1,8 @@
+[
+  { "id": "cat_1", "name": "Logins", "icon": "key-round", "color": "#22C55E" },
+  { "id": "cat_2", "name": "Personal", "icon": "user", "color": "#3B82F6" },
+  { "id": "cat_3", "name": "Work", "icon": "briefcase", "color": "#8B5CF6" },
+  { "id": "cat_4", "name": "Social", "icon": "share-2", "color": "#EC4899" },
+  { "id": "cat_5", "name": "Entertainment", "icon": "tv", "color": "#F59E0B" },
+  { "id": "cat_6", "name": "Financial", "icon": "credit-card", "color": "#10B981" }
+]

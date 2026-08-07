@@ -1,0 +1,9 @@
+{
+  "theme": "light",
+  "autoLockMinutes": 15,
+  "clearClipboardSeconds": 30,
+  "defaultCategory": "Personal",
+  "showFavicons": true,
+  "compactView": false,
+  "securityAlerts": true
+}

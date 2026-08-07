@@ -1,0 +1,6 @@
+{
+  "name": "PassSafe",
+  "description": "Minimalist AES-256 encrypted password manager with vault management, password generator, export/import, and dark mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
